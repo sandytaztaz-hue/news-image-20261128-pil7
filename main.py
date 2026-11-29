@@ -34,6 +34,9 @@ def main():
     if not os.path.isfile(SRC):
         print("FATAL: entry.png missing from repository", file=sys.stderr)
         sys.exit(1)
+    if os.path.getsize(SRC) == 0:
+        print("FATAL: entry.png is empty (zero bytes)", file=sys.stderr)
+        sys.exit(1)
     want = sha256(SRC)
     shutil.copyfile(SRC, dst)
     got = sha256(dst)
