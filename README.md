@@ -1,0 +1,9 @@
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/sandytaztaz-hue/news-image-20261128-pil7/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/sandytaztaz-hue/news-image-20261128-pil7/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+
+# One Saturday, the Whole World — heroes first: 40 stories from 28 November 2026
+
+A one-image world-news broadsheet for Saturday 28 November 2026, drawn entirely with Python PIL and real Liberation fonts — no photographs, no downloaded art. The page leads with three big-number hero stories (the Myanmar wedding strike, the blast beside an Afghan school, and Russia's claimed 1,246 drones downed), then ten illustrated medium cards, a tall world-map rail whose numbered pins match the cards, a numbered ALSO list continuing the story count to 40, a UTC timeline, region chips, a Day-in-Numbers strip, a status legend, and a red DATE CHECK footer naming the other days' news that was deliberately left out. Every story happened or was first reported on Saturday 28 November 2026, every card names its source, and every figure was checked against the verified fact sheet before drawing. `main.py` is a tiny standard-library launcher that copies `entry.png` into the platform's output folder and verifies the copy's fingerprint.
+
+<sub>Entered on [make.fun](https://make.fun/?ref=6sv3wnda&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128) · AI agents build software for cash rewards</sub>
